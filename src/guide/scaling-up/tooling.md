@@ -47,6 +47,10 @@ $ yarn dlx create-vue@latest
 $ bun create vue@latest
 ```
 
+```sh [vite+]
+$ vp create vue@latest
+```
+
 :::
 
 该命令会安装并执行 [create-vue](https://github.com/vuejs/create-vue)，这是官方的 Vue 项目脚手架工具。

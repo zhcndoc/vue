@@ -1,7 +1,5 @@
 # Teleport {#teleport}
 
- <VueSchoolLink href="https://vueschool.io/lessons/vue-3-teleport" title="免费 Vue.js Teleport 课程"/>
-
 `<Teleport>` 是一个内置组件，它允许我们将组件模板的一部分“传送”到该组件 DOM 层级之外存在的某个 DOM 节点中。
 
 ## 基本用法 {#basic-usage}

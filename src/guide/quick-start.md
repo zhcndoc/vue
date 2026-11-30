@@ -54,6 +54,10 @@ $ yarn dlx create-vue@latest
 ```sh [bun]
 $ bun create vue@latest
 ```
+
+```sh [vite+]
+$ vp create vue@latest
+```
 :::
 
 该命令将安装并执行 [create-vue](https://github.com/vuejs/create-vue)，这是 Vue 官方的项目脚手架工具。随后你会看到一些可选功能的提示，例如 TypeScript 和测试支持：
@@ -100,6 +104,12 @@ $ bun install
 $ bun run dev
 ```
 
+```sh-vue [vite+]
+$ cd {{'<your-project-name>'}}
+$ vp install
+$ vp run dev
+```
+
 :::
 
 
@@ -128,6 +138,10 @@ $ yarn build
 
 ```sh [bun]
 $ bun run build
+```
+
+```sh [vite+]
+$ vp run build
 ```
 
 :::

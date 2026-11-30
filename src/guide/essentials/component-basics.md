@@ -628,6 +628,4 @@ const BlogPost = {
 当 `is` 用在原生 HTML 元素上时，其值必须添加 `vue:` 前缀，才能被解释为 Vue 组件。这是为了避免与原生的 [自定义内置元素](https://html.spec.whatwg.org/multipage/custom-elements.html#custom-elements-customized-builtin-example) 混淆。
 :::
 
-到这里，你目前只需要了解这些关于 DOM 内模板解析注意事项的内容——事实上，这也就是 Vue _基础篇_ 的结束。恭喜你！还有很多内容值得学习，但首先，我们建议你先休息一下，自己动手玩一玩 Vue——做点有趣的东西，或者如果你还没看过，可以先看看一些[示例](/examples/)。
-
-当你对刚刚吸收的知识感到熟悉之后，就继续阅读本指南，深入了解组件的更多内容。
+目前你只需要了解这些 DOM 内模板解析的注意事项。

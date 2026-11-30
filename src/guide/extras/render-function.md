@@ -245,7 +245,7 @@ vnode 表示的是已经创建好的渲染输出，而不是组件定义。在 `
 
 ## JSX / TSX {#jsx-tsx}
 
-[JSX](https://facebook.github.io/jsx/) 是 JavaScript 的一种类似 XML 的扩展，允许我们编写如下代码：
+[JSX](https://react.dev/learn/writing-markup-with-jsx) 是 JavaScript 的一种类似 XML 的扩展，允许我们编写如下代码：
 
 ```jsx
 const vnode = <div>hello</div>

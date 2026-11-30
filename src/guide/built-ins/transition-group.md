@@ -12,7 +12,7 @@ import ListStagger from './transition-demos/ListStagger.vue'
 
 `<TransitionGroup>` 支持与 `<Transition>` 相同的 props、CSS 过渡类以及 JavaScript 钩子监听器，但有以下区别：
 
-- 默认情况下，它不会渲染包装元素。不过你可以通过 `tag` prop 指定要渲染的元素。
+- 它接受 `tag` prop，用于指定包裹列表的元素。默认情况下，它和 `<Transition>` 一样不会渲染包装元素。
 
 - [过渡模式](./transition#transition-modes) 不可用，因为我们不再在互斥元素之间切换。
 

@@ -64,3 +64,7 @@ setTimeout(() => {
 <!-- https://www.figma.com/file/Xw3UeNMOralY6NV7gSjWdS/Vue-Lifecycle -->
 
 有关所有生命周期钩子及其各自使用场景的详细信息，请参阅 <span class="composition-api">[生命周期钩子 API 参考](/api/composition-api-lifecycle)</span><span class="options-api">[生命周期钩子 API 参考](/api/options-lifecycle)</span>。
+
+到这里，Vue 的 _基础篇_ 就结束了。恭喜你！还有很多内容值得学习，但首先，我们建议你先休息一下，自己动手玩一玩 Vue——做点有趣的东西，或者如果你还没看过，可以先看看一些[示例](/examples/)。
+
+当你对刚刚吸收的知识感到熟悉之后，就继续阅读本指南，深入了解组件的更多内容。
